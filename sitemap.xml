@@ -1,4 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://realestatesherbrooke.com/</loc><priority>1.0</priority></url>
+  <url><loc>https://realestatesherbrooke.com/areas/lennoxville/</loc><priority>0.7</priority></url>
+  <url><loc>https://realestatesherbrooke.com/areas/magog/</loc><priority>0.7</priority></url>
+  <url><loc>https://realestatesherbrooke.com/areas/north-hatley/</loc><priority>0.7</priority></url>
+  <url><loc>https://realestatesherbrooke.com/areas/stanstead/</loc><priority>0.7</priority></url>
+  <url><loc>https://realestatesherbrooke.com/areas/ayers-cliff/</loc><priority>0.7</priority></url>
+  <url><loc>https://realestatesherbrooke.com/areas/lac-brome-knowlton/</loc><priority>0.7</priority></url>
+  <url><loc>https://realestatesherbrooke.com/areas/sutton/</loc><priority>0.7</priority></url>
+  <url><loc>https://realestatesherbrooke.com/areas/waterville/</loc><priority>0.7</priority></url>
 </urlset>
